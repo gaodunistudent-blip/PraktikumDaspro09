@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class GroupScoreAttendanceNo {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        
+
         int i = 1, j, score;
         float totalScore, avgScore;
 
