@@ -1,5 +1,21 @@
 # Jobsheet 6 – Programming Fundamentals 2026
 
+## Repository Structure
+
+```text
+.
+├── QUIZ1/
+├── Quiz2.java/
+├── jobsheet5/
+├── jobsheet7/
+├── jobsheet8/
+├── jobsheet 12/
+│   └── Jobsheet12/
+├── uts/
+├── StudiKasus109.java
+└── StudiKasus209.java
+```
+
 ## Student Information
 
 - **Name:** gaod
